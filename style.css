@@ -1,0 +1,608 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Pliant", sans-serif;
+
+}
+
+.menu {
+    background-color: #00DB1E;
+    height: 90px;
+    display: flex;
+}
+
+
+
+.name {
+    font-family: "Pliant", sans-serif;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 32px;
+    display: inline-flex;
+    text-wrap: nowrap;
+    margin-top: 30px;
+    margin-left: 20px;
+    color: #FFFFFF;
+}
+
+.menuNav {
+    font-family: "Pliant", sans-serif;
+    align-items: center;
+    list-style-type: none;
+    display: flex;
+    margin-left: 190px; 
+}
+
+.textnav {
+    text-decoration: none;
+    margin: 15px;
+    color: #FFFFFFCC;
+    font-size: 18px;
+    font-weight: 500;
+    transition: transform 0.3s ease;
+}
+
+.textnav:hover {
+    color: antiquewhite;
+    transform: scale(1.2);
+}
+
+.buyHelp {
+    font-family: "Pliant", sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    color: #FFFFFFB2;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    text-align: end;
+    margin-left: 100px;
+}
+.phoneNumber {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.phoneNumber:hover {
+    color: antiquewhite;
+}
+
+.callMe {
+    border-radius: 6px;
+    height: 44px;
+    width: 144px ;
+    font-weight: 500;
+    font-size: 15px;
+    color: #00DB1E;
+    font-family: "Pliant", sans-serif;
+    background-color: #FFFFFF;
+    border: 0;
+    transition: transform 0.3s ease;
+    margin-top: 20px;
+    margin-left: 40px;
+    cursor: pointer;
+}
+
+.callMe:hover {
+    transform: scale(1.2);
+    color: chartreuse;
+    background-color: mintcream
+}
+
+.callMe:active {
+    background-color: lightgray;
+    color: darkgreen;
+}
+
+.photo1 {
+    width: 705px;
+    height: 789px;
+}
+
+.container-ph {
+    display: flex;
+}
+
+.container_photo {
+    display: flex;
+    flex-direction: column;
+}
+
+.privat {
+   font-family: "Pliant", sans-serif;
+   font-size: 64px; 
+   margin-top: 70px;
+   margin-left: 120px;
+   font-weight: 700;
+   float: right;
+}
+
+
+.massage {
+    display: flex;
+    float: right;
+    font-family: "Pliant", sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    margin-left: 130px;
+}
+
+.numberphone {
+    display: flex;
+    float: right;
+    width: 306px;
+    height: 56px;
+    background-color: #00DB1E;
+    border-radius: 32px;
+    padding: 20px 32px;
+    text-decoration: none;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.number {
+    display: inline-block;
+    width: 306px;
+    height: 56px;
+    border: 0;
+    border-radius: 32px;
+    padding: 20px 32px;
+    background-color: #00DB1E;
+    font-family: "Pliant", sans-serif;
+    font-size: 18px;
+    color: #FFFFFF;
+    font-weight: 700;
+    margin-top: 20px;
+    margin-left: 130px;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.number:hover {
+    transform: scale(1.2);
+    color: lightgrey;
+    background-color: lawngreen;
+}
+
+.textbtn {
+    margin-right: 5px;
+position: relative;
+bottom: 10px;
+}
+
+.arrow {
+    margin-left: 4px;
+    position: relative;
+    bottom: 3px;
+
+}
+
+.first {
+    font-family: "Pliant", sans-serif;
+    font-size: 15px;
+    color: #00000066;
+    margin-left: 140px;
+    margin-top: 15px;
+}
+
+.about {
+    width: 100%;
+    height: 380px;
+    background-color: #00DB1E;
+}
+
+.box-container {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.box {
+    font-family: "Pliant", sans-serif;
+    font-size: 18px;
+    color: #FFFFFFB2;
+    font-weight: 700;
+    margin-top: 60px;
+}
+
+.photo2 {
+    float: right;
+}
+
+.aboutUsCompany {
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+    margin-top: 200px;
+    margin-left: 100px;
+}
+
+.aboutme {
+    font-family: "Pliant", sans-serif;
+    color: #00DB1E;
+    font-size: 18px;
+    font-weight: 500px;
+    margin-bottom: 20px;
+}
+
+.fiveYears {
+    font-family: "Pliant", sans-serif;
+    font-weight: 700;
+    font-size: 48px;
+}
+
+.visit {
+    font-weight: 500;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.moreinformation {
+    margin-top: 25px;
+    width: 167px;
+    height: 56px;
+    border: none;
+    border-radius: 32px;
+    padding: 20px 32px;
+    background-color: #00DB1E;
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: 700;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.moreinformation:hover {
+    transform: scale(1.3);
+    color: darkgray;
+    background-color: darkgreen;
+}
+
+.more {
+ position: relative; 
+ right: 7px;
+ bottom: 3px;
+}
+
+.myPrice {
+    margin-top: 150px;
+
+}
+
+.myFavorite {
+    font-size: 28px;
+    color: #00DB1E;
+    font-weight: 500;
+    margin-left: 45%;
+}
+
+.ophion  {
+    font-weight: 700;
+    font-size: 64px;
+    margin-top: 10px;
+    margin-left: 450px;
+}
+
+.relax {
+    font-weight: 500;
+    font-size: 24px;
+    margin-top: 15px;
+    margin-left: 35%;
+}
+
+.card {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+}
+
+
+ .card-1, .card-2, .card-3, .card-4, .card-5 {
+    height: 380px;
+   width: 350px;
+   border-radius: 20px;
+   background-image: url(img/hand.jpg);
+   background-size: cover;
+   background-repeat: no-repeat;
+   margin-top: 50px;
+   margin-left: 50px;
+ }
+
+.card-2 {
+    background-image: url(img/back.jpg);
+    background-position: center;
+}
+
+.card-3 {
+    background-image: url(img/neck.jpg);
+    background-position: center;
+}
+
+.card-4 {
+    background-image: url(img/bady.jpg);
+    background-position: center;
+}
+
+.card-5 {
+    background-image: url(img/man.jpg);
+}
+
+.thai, .backmassage, .neckmassage, .badymassage, .workmassage  {
+     color: #FFFFFF;
+     font-size: 28px;
+     margin-top: 320px;
+     margin-left: 60px;
+}
+
+.backmassage {
+    margin-left: 90px;
+}
+
+.neckmassage {
+    margin-left: 95px;
+}
+
+.badymassage {
+    margin-left: 70px;
+}
+
+.workmassage {
+    margin-left: 10px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.myDiplom {
+    margin-left: 300px;
+}
+
+.diplom {
+    margin-top: 100px;
+    margin-left: 290px;
+    font-size: 48px;
+    letter-spacing: 4px;
+}
+
+.photoDiplom {
+    margin-left: -70px;
+    padding: 50PX;
+}
+
+.mypeople {
+    font-size: 64px;
+    font-weight: 700;
+    margin-top: 70px;
+    margin-left: 640px;
+}
+
+.job {
+    font-size: 24px;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.reviews {
+    padding: 80px 0;
+    background: #f7f7f7;
+}
+
+.reviewsTitle {
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 50px;
+    font-family: "Pliant", sans-serif;
+}
+
+.reviewsContainer {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.reviewCard {
+    position: relative;
+    width: 320px;
+    min-height: 360px;
+    background: #fff;
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    overflow: hidden;
+    z-index: 1;
+    cursor: pointer;
+}
+
+.reviewCard::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    padding: 3px;
+    border-radius: 20px;
+
+    background: linear-gradient(
+        90deg,
+        #00DB1E,
+        #8BFF9B,
+        #00DB1E,
+        #006400,
+        #00DB1E
+    );
+
+    background-size: 300% 300%;
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+
+    opacity: 0;
+}
+
+.reviewCard:hover::before {
+    opacity: 1;
+    animation: borderMove 2.5s linear infinite;
+}
+
+@keyframes borderMove {
+
+    0% {
+        background-position: 0% 50%;
+    }
+
+    100% {
+        background-position: 300% 50%;
+    }
+
+}
+
+.reviewCard:hover {
+    transform: translateY(-8px);
+    transition: .3s;
+    box-shadow: 0 12px 30px rgba(0,0,0,.18);
+}
+
+.photo {
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: #d9d9d9;
+    border: 3px solid #00DB1E;
+}
+
+.reviewCard h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    font-family: "Pliant", sans-serif;
+}
+
+.reviewCard p {
+    line-height: 1.6;
+    font-size: 16px;
+    font-family: "Pliant", sans-serif;
+}
+
+.order {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-weight: 700;
+    font-size: 48px;
+}
+
+.idea {
+    text-align: center;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.contakts {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.customername {
+    margin-top: 20px;
+    width: 540px;
+    height: 56px;
+    color: #00000033;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.numbercustomer {
+    margin-top: 20px;
+      width: 540px;
+    height: 56px;
+    color: #00000033;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.email {
+    margin-top: 20px;
+        width: 540px;
+    height: 56px;
+    color: #00000033;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.number1 {
+    display: inline-block;
+    width: 306px;
+    height: 56px;
+    border: 0;
+    border-radius: 32px;
+    padding: 20px 32px;
+    background-color: #00DB1E;
+    font-family: "Pliant", sans-serif;
+    font-size: 18px;
+    color: #FFFFFF;
+    font-weight: 700;
+    margin-top: 20px;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.number1:hover {
+    transform: scale(1.2);
+    color: lightgrey;
+    background-color: lawngreen;
+}
+
+.last {
+    margin-top: 20px;
+    font-size: 13px;
+    font-weight: 700px;
+}
+
+.green {
+    color: #00DB1E;
+}
+
+.footermap {
+    background-color: #00DB1E;
+    width: auto;
+    height: 450px;
+    margin-top: 60px;
+}
+
+iframe {
+    float: right;
+}
+
+.contactsme {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    color: #d9d9d9
+}
+
+.myContacts {
+    margin-top: 20%;
+}
+
+.socialphoto {
+    display: inline-block;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    margin-left: 250px;
+}
+
+.english {
+    text-align: center;
+}
